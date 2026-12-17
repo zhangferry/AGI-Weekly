@@ -8,12 +8,13 @@ AGI 摸鱼周报是一份每周更新的 AI 技术周报，关注 Coding Agent�
 
 ## 最新一期
 
-- [AGI 摸鱼周报 #27：用模型最多的已经不是人，是 AI 自己](./issues/agiweekly_27.md)
+- [AGI 摸鱼周报 #28：Skydive 来了，又有一批工作要被 AI 替代了](./issues/agiweekly_28.md)
 
 ## 往期周报
 
 | 期数 | 标题 | 博客 |
 | --- | --- | --- |
+| #28 | [Skydive 来了，又有一批工作要被 AI 替代了](./issues/agiweekly_28.md) | [在线阅读](https://zhangferry.com/weeklys/agiweekly_28/) |
 | #27 | [用模型最多的已经不是人，是 AI 自己](./issues/agiweekly_27.md) | [在线阅读](https://zhangferry.com/weeklys/agiweekly_27/) |
 | #26 | [给 agent 的目标，可以再大 100 倍](./issues/agiweekly_26.md) | [在线阅读](https://zhangferry.com/weeklys/agiweekly_26/) |
 | #25 | [从写 skill 到运营 skill](./issues/agiweekly_25.md) | [在线阅读](https://zhangferry.com/weeklys/agiweekly_25/) |
